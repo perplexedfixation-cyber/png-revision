@@ -1,0 +1,46 @@
+{
+    "streams": [
+      {
+        "id": "g10.maths",
+        "grade": 10,
+        "subject": "Mathematics",
+        "status": "active",
+        "topics": []
+      },
+      {
+        "id": "g12.generalmaths",
+        "grade": 12,
+        "subject": "General Mathematics",
+        "status": "queued",
+        "topics": []
+      },
+      {
+        "id": "g12.advmaths",
+        "grade": 12,
+        "subject": "Advanced Mathematics",
+        "status": "queued",
+        "topics": []
+      },
+      {
+        "id": "g10.english",
+        "grade": 10,
+        "subject": "English",
+        "status": "queued",
+        "topics": []
+      },
+      {
+        "id": "g12.appliedenglish",
+        "grade": 12,
+        "subject": "Applied English",
+        "status": "queued",
+        "topics": []
+      },
+      {
+        "id": "g12.langlit",
+        "grade": 12,
+        "subject": "Language & Literature",
+        "status": "queued",
+        "topics": []
+      }
+    ]
+  }
