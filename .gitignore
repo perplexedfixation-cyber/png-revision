@@ -1,0 +1,7 @@
+node_modules/
+.next/
+fode-pdfs/
+past-papers/
+.DS_Store
+.env
+*.pdf
